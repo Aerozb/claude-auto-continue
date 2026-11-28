@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">AutoContinue</title>
+  <desc id="desc">A white continuation loop and play mark on a blue-indigo rounded square.</desc>
+  <defs><linearGradient id="tile" gradientUnits="userSpaceOnUse" x1="24" y1="20" x2="230" y2="244"><stop stop-color="#428ffa"/><stop offset=".52" stop-color="#356bf2"/><stop offset="1" stop-color="#4639d3"/></linearGradient></defs>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#tile)" stroke="#fff" stroke-opacity=".137" stroke-width="1.4"/>
+  <path d="M176.177 181.506 A72 72 0 1 1 190.354 92" fill="none" stroke="#fff" stroke-width="14.5" stroke-linecap="round"/>
+  <path d="M201.614 109.521 Q202 113 198.833 111.51 L171.167 98.49 Q168 97 170.912 95.059 L195.088 78.941 Q198 77 198.387 80.479 Z" fill="#fff"/>
+  <path d="M109 106 Q109 101 113.288 103.573 L149.713 125.428 Q154 128 149.713 130.573 L113.288 152.428 Q109 155 109 150 Z" fill="#fff"/>
+</svg>

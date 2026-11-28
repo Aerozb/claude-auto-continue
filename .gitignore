@@ -1,0 +1,48 @@
+# Built executables and symbols
+*.exe
+*.dll
+*.pdb
+/app/AutoContinue.exe.config
+# Generated build, package, recovery and test output
+/workspace/obj/
+/workspace/artifacts/
+/workspace/legacy/
+/workspace/releases/
+**/bin/
+**/obj/
+*.zip
+*.log
+*.tmp
+*.bak
+*.dmp
+*.jsonl
+*.user
+*.suo
+# Local settings, credentials and assistant state
+.env
+.env.*
+!.env.example
+settings.json
+settings.*.json
+*.local.json
+*.local.config
+*.pem
+*.key
+*.pfx
+*.p12
+**/.claude/
+**/.codex/
+**/.vs/
+**/.idea/
+**/__pycache__/
+*.pyc
+node_modules/
+.venv/
+.local/
+.tmp/
+# Source runtime config is part of the build
+!/workspace/src/AutoContinue.exe.config
+
+# Keep project collaboration entrypoints even with global ignore rules.
+!AGENTS.md
+!CLAUDE.md
