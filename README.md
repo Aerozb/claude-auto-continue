@@ -6,15 +6,21 @@ Windows 上的 Claude Code 自动继续工具：当前一轮停下后，向选�
 
 需要 Windows 10/11、.NET Framework 4.8、Windows PowerShell 5.1。助手与 Claude 使用相同权限级别；不需要 Node.js、Python 或 NuGet。
 
-源码仓库不包含旧版 EXE。在项目根目录运行以下命令，从源码编译并执行隔离回归测试：
+从 [Releases](https://github.com/Aerozb/claude-auto-continue/releases/latest) 下载 `AutoContinue-Windows-v2.3.0.zip`，完整解压后双击根目录的 `AutoContinue.exe`。保留同级 `app/` 文件夹，不要只复制一个 EXE，也不要直接在压缩包内运行。
+
+点击“刷新”，勾选会话，设置内容、等待时间和次数上限，再点击“开始运行”。按 **Ctrl+Alt+Q** 或点击“暂停运行”停止后续发送。
+
+首次启动默认暂停；再次打开只显示已有助手。关闭窗口默认留在托盘，完全退出使用托盘右键菜单。设置与日志保存在 `%LOCALAPPDATA%\AutoContinue\`；登录启动为可选设置，移动目录后需重新设置。
+
+## 从源码构建
+
+下载源码的使用者可在项目根目录运行以下命令，编译并执行隔离回归测试；可执行软件压缩包无需构建：
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\workspace\scripts\build.ps1" -Test
 ```
 
-构建完成后双击根目录 `AutoContinue.exe`；已有完整程序包可直接运行。点击“刷新”，勾选会话，设置内容、等待时间和次数上限，再点击“开始运行”。按 **Ctrl+Alt+Q** 或点击“暂停运行”停止后续发送。
-
-首次启动默认暂停；再次打开只显示已有助手。关闭窗口默认留在托盘，完全退出使用托盘右键菜单。设置与日志保存在 `%LOCALAPPDATA%\AutoContinue\`；登录启动为可选设置，移动目录后需重新设置。
+构建完成后双击根目录 `AutoContinue.exe`。构建脚本与开发文档仅在源码仓库中提供。
 
 ## 使用限制
 
